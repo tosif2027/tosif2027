@@ -1,38 +1,46 @@
 # Hi 👋, I'm Tosif Raza Mansoori
 
-🎓 B.Tech CSE Student at LNCT Indore (2027)
+🎓 B.Tech Computer Science & Engineering Student at LNCT Indore (Graduating 2027)
 
-💻 Aspiring Data Analyst
+📊 Aspiring Data Analyst | Python Developer | Business Intelligence Enthusiast
 
-## 🚀 Skills
+---
+
+## 🚀 Technical Skills
 
 - Python
-- Data Analytics
-- Tableau
-- Power BI
+- Data Analysis
 - Microsoft Excel
+- Power BI
+- Tableau
 - Pandas
 - NumPy
 - Matplotlib
 - Seaborn
+- Machine Learning
 - Git & GitHub
+
+---
 
 ## 📌 Featured Projects
 
-📊 Bank Customer Churn Prediction
+### 📈 Bank Customer Churn Prediction Dashboard
+Developed an interactive Streamlit dashboard to predict customer churn using Machine Learning and visualize business insights.
 
-🍬 Nassau Candy Distributor Analysis
+### 🍬 Nassau Candy Analytics Dashboard
+Built an interactive analytics dashboard to analyze sales, profitability, and business performance using Python and Streamlit.
+
+---
 
 ## 🌱 Currently Learning
 
 - SQL
-- Machine Learning
+- Advanced Machine Learning
 - Data Visualization
+
+---
 
 ## 📫 Connect with Me
 
-LinkedIn:
-https://linkedin.com/in/tosif-raza-mansoori
-
-Email:
-tosifmansoori517@gmail.com
+- LinkedIn: www.linkedin.com/in/tosif-raza-mansoori
+- Email: tosifmansoori517@gmail.com
